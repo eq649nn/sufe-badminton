@@ -1,0 +1,291 @@
+{
+  "dates": [
+    {
+      "month": 4,
+      "day": 13,
+      "weekday": "一"
+    },
+    {
+      "month": 4,
+      "day": 14,
+      "weekday": "二"
+    },
+    {
+      "month": 4,
+      "day": 15,
+      "weekday": "三"
+    },
+    {
+      "month": 4,
+      "day": 16,
+      "weekday": "四"
+    },
+    {
+      "month": 4,
+      "day": 17,
+      "weekday": "五"
+    },
+    {
+      "month": 4,
+      "day": 18,
+      "weekday": "六"
+    },
+    {
+      "month": 4,
+      "day": 19,
+      "weekday": "日"
+    }
+  ],
+  "timeSlots": [
+    "09:30-11:45",
+    "12:00-13:00",
+    "13:00-15:00",
+    "15:00-17:00",
+    "18:00-20:00",
+    "20:00-22:00"
+  ],
+  "bookings": [
+    {
+      "timeSlot": "09:30-11:45",
+      "dayIndex": 5,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 11,
+          "booker": "校羽毛球队训练(封场)"
+        }
+      ]
+    },
+    {
+      "timeSlot": "09:30-11:45",
+      "dayIndex": 6,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 11,
+          "booker": "研究生文体中心"
+        }
+      ]
+    },
+    {
+      "timeSlot": "12:00-13:00",
+      "dayIndex": 6,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 11,
+          "booker": "研究生文体中心"
+        }
+      ]
+    },
+    {
+      "timeSlot": "13:00-15:00",
+      "dayIndex": 5,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 11,
+          "booker": "学生羽协活动"
+        }
+      ]
+    },
+    {
+      "timeSlot": "13:00-15:00",
+      "dayIndex": 6,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 11,
+          "booker": "外语学院师生校友赛"
+        }
+      ]
+    },
+    {
+      "timeSlot": "15:00-17:00",
+      "dayIndex": 1,
+      "bookings": [
+        {
+          "startCourt": 5,
+          "endCourt": 11,
+          "booker": "校羽毛球队训练"
+        }
+      ]
+    },
+    {
+      "timeSlot": "15:00-17:00",
+      "dayIndex": 5,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 11,
+          "booker": "校友俱乐部活动 (15:00-18:00)"
+        }
+      ]
+    },
+    {
+      "timeSlot": "15:00-17:00",
+      "dayIndex": 6,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 11,
+          "booker": "外语学院师生校友赛"
+        }
+      ]
+    },
+    {
+      "timeSlot": "18:00-20:00",
+      "dayIndex": 0,
+      "bookings": [
+        {
+          "startCourt": 2,
+          "endCourt": 3,
+          "booker": "法学院"
+        }
+      ]
+    },
+    {
+      "timeSlot": "18:00-20:00",
+      "dayIndex": 1,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 11,
+          "booker": "教工羽协 (17:00-20:00)"
+        }
+      ]
+    },
+    {
+      "timeSlot": "18:00-20:00",
+      "dayIndex": 2,
+      "bookings": [
+        {
+          "startCourt": 2,
+          "endCourt": 3,
+          "booker": "计算机"
+        }
+      ]
+    },
+    {
+      "timeSlot": "18:00-20:00",
+      "dayIndex": 3,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 11,
+          "booker": "教工羽协 (17:00-20:00)"
+        }
+      ]
+    },
+    {
+      "timeSlot": "18:00-20:00",
+      "dayIndex": 4,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 2,
+          "booker": "统计学院"
+        }
+      ]
+    },
+    {
+      "timeSlot": "18:00-20:00",
+      "dayIndex": 5,
+      "bookings": [
+        {
+          "startCourt": 5,
+          "endCourt": 6,
+          "booker": "人文学院"
+        }
+      ]
+    },
+    {
+      "timeSlot": "18:00-20:00",
+      "dayIndex": 6,
+      "bookings": [
+        {
+          "startCourt": 2,
+          "endCourt": 3,
+          "booker": "计算机"
+        }
+      ]
+    },
+    {
+      "timeSlot": "20:00-22:00",
+      "dayIndex": 0,
+      "bookings": [
+        {
+          "startCourt": 2,
+          "endCourt": 3,
+          "booker": "数学院"
+        }
+      ]
+    },
+    {
+      "timeSlot": "20:00-22:00",
+      "dayIndex": 1,
+      "bookings": [
+        {
+          "startCourt": 8,
+          "endCourt": 9,
+          "booker": "会计学院"
+        }
+      ]
+    },
+    {
+      "timeSlot": "20:00-22:00",
+      "dayIndex": 2,
+      "bookings": [
+        {
+          "startCourt": 3,
+          "endCourt": 4,
+          "booker": "公管学院"
+        }
+      ]
+    },
+    {
+      "timeSlot": "20:00-22:00",
+      "dayIndex": 3,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 4,
+          "booker": "金融学院(本研)"
+        }
+      ]
+    },
+    {
+      "timeSlot": "20:00-22:00",
+      "dayIndex": 4,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 2,
+          "booker": "数学院"
+        }
+      ]
+    },
+    {
+      "timeSlot": "20:00-22:00",
+      "dayIndex": 5,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 7,
+          "booker": "国交学院"
+        }
+      ]
+    },
+    {
+      "timeSlot": "20:00-22:00",
+      "dayIndex": 6,
+      "bookings": [
+        {
+          "startCourt": 1,
+          "endCourt": 4,
+          "booker": "金融学院(本研)"
+        }
+      ]
+    }
+  ]
+}
